@@ -1,9 +1,15 @@
 # Drop It Like It's Prod
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Bounty: $2](https://img.shields.io/badge/bounty-%242-green.svg)](https://make.fun/competitions/u-cukimbekk-drop-it-like-it-s-prod-97590611)
-[![Entry: one line](https://img.shields.io/badge/entry-one%20line-blue.svg)](https://make.fun/competitions/u-cukimbekk-drop-it-like-it-s-prod-97590611)
+[![make.fun · u-cukimbekk-drop-it-like-it-s-prod-97590611](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
+[![rank](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/ASEP9929/makefun-drop-it-like-its-prod-01/rank.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
+[![reward](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/ASEP9929/makefun-drop-it-like-its-prod-01/reward.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
 
-Entry for the [Drop It Like It's Prod](https://make.fun/competitions/u-cukimbekk-drop-it-like-it-s-prod-97590611) bounty on make.fun: the funniest one-line excuse an AI agent gives right after accidentally dropping the production database.
+A one-line AI excuse for dropping the production database, entered in the [make.fun](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611) bounty.
+
+## Run
+
+```bash
+node main.ts
+```
 
 `main.ts` (Node 22, no dependencies) writes a single line of at most 280 characters to `/output/entry.txt`.
